@@ -25,7 +25,7 @@
     "React"
   ],
   "author": "darkroomengineering",
-  "license": "ISC",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/darkroomengineering/elastica.git"
@@ -35,7 +35,8 @@
   },
   "homepage": "https://elastica.darkroom.engineering/",
   "files": [
-    "dist"
+    "dist",
+    "LICENSE"
   ],
   "dependencies": {},
   "devDependencies": {
